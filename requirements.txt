@@ -1,0 +1,9 @@
+streamlit
+fastapi
+uvicorn
+langgraph
+langchain-core
+langchain-groq
+tavily-python
+python-dotenv
+pydantic
